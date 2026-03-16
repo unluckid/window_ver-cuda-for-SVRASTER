@@ -63,7 +63,7 @@ This project is a modified version (Windows Port) of the original SVRASTER repos
 
 Original Project: NVlabs/svraster
 
-Modifications by: [Your GitHub ID]
+Modifications by: [unluckid]
 
 Key Changes:
 
